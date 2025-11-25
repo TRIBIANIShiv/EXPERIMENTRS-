@@ -1,0 +1,1 @@
+/*Q14(1):  Write a program to create a static library for performing arithmetic functions. */
